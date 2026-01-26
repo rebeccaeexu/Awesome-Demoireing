@@ -20,6 +20,7 @@ Continual improvements are being made to this repository. If you come across any
 
 | Title | Paper | Code | Dataset | Key Words |
 | --- | --- | --- | --- | --- |
+| ESwinDNet: Image Demoiréing Using Multiscale Swin Transformer Layers | [ICIP-2025](https://ieeexplore.ieee.org/document/11084615) | [ESwinDNet](https://github.com/Karim19Alaa/ESwinDNet) |     |  |
 | Video Demoireing using Focused-Defocused Dual-Camera System | [TPAMI-2025](https://www.arxiv.org/abs/2508.03449) | [dual_lens-demoireing](https://github.com/circle11111/dual_lens_demoireing) |     | Focused-Defocused |
 | Image DeMoiréing Using Dual Camera Fusion on Mobile Phones | [ICME-2025](https://arxiv.org/pdf/2506.08361) | [DCID](https://github.com/Mrduckk/DCID) | [DCID](https://github.com/Mrduckk/DCID) | Dual Camera |
 | Moiré Zero: An Efficient and High-Performance Neural Architecture for Moiré Removal | [arxiv-2025](https://arxiv.org/abs/2507.22407) | [Moire-Zero](https://github.com/sngryongLee/Moire-Zero) | [TIP18](https://yujingsun.github.io/dataset/moireDatareadMe.txt), [FHDMi](https://github.com/PKU-IMRE/FHDe2Net), [UHDM](https://drive.google.com/drive/folders/1DyA84UqM7zf3CeoEBNmTi_dJ649x2e7e) |     |
