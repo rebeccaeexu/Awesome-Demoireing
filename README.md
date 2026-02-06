@@ -20,6 +20,7 @@ Continual improvements are being made to this repository. If you come across any
 
 | Title | Paper | Code | Dataset | Key Words |
 | --- | --- | --- | --- | --- |
+| UniDemoiré: Towards Universal Image Demoiréing with Data Generation and Synthesis | [AAAI-2025](https://arxiv.org/abs/2502.06324) | [UniDemoire](https://github.com/4DVLab/UniDemoire) | --- | --- |
 | ESwinDNet: Image Demoiréing Using Multiscale Swin Transformer Layers | [ICIP-2025](https://ieeexplore.ieee.org/document/11084615) | [ESwinDNet](https://github.com/Karim19Alaa/ESwinDNet) |     |  |
 | Video Demoireing using Focused-Defocused Dual-Camera System | [TPAMI-2025](https://www.arxiv.org/abs/2508.03449) | [dual_lens-demoireing](https://github.com/circle11111/dual_lens_demoireing) |     | Focused-Defocused |
 | Image DeMoiréing Using Dual Camera Fusion on Mobile Phones | [ICME-2025](https://arxiv.org/pdf/2506.08361) | [DCID](https://github.com/Mrduckk/DCID) | [DCID](https://github.com/Mrduckk/DCID) | Dual Camera |
