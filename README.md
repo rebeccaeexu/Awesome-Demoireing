@@ -28,7 +28,7 @@ Continual improvements are being made to this repository. If you come across any
 | Freqformer: Image-Demoir\'eing Transformer via Efficient Frequency Decomposition | [arxiv-2025](https://arxiv.org/pdf/2505.19120) | [Freqformer](https://github.com/xyLiu339/Freqformer) |     |     |
 | DSDNet: Raw Domain Demoiréing via Dual Color-Space Synergy | [ICML-2025](https://arxiv.org/abs/2504.15756) | [DSDNet-project page](https://xxxxxxxxdsdnet.github.io/DSDNet/) |     |     |
 | Pyramid Learnable Bandpass Filters for Ultra-High-Definition Image Demoiréing | [TCSVT-2025](https://ieeexplore.ieee.org/abstract/document/10904420) |     |     |     |
-| P-BiC: Ultra-High-Definition Image Moiré Patterns Removal via Patch Bilateral Compensation | [ACMMM-2024](https://openreview.net/pdf?id=DntswNJ3RN) |     |     |     |
+| P-BiC: Ultra-High-Definition Image Moiré Patterns Removal via Patch Bilateral Compensation | [ACMMM-2024](https://openreview.net/pdf?id=DntswNJ3RN) |  [P-BiC](https://github.com/zeyuxiao1997/P-BiC)   |     |     |
 | Image Demoiréing in RAW and sRGB Domains | [ECCV-2024](https://arxiv.org/pdf/2312.09063.pdf) | [RRID](https://github.com/rebeccaeexu/RRID) | [TMM22](https://github.com/tju-chengyijia/RDNet) |     |
 | Multibranch Wavelet-Based Network for Image Demoiréing | [Sensors-2024](https://www.mdpi.com/1424-8220/24/9/2762) |     |     |     |
 | Image Demoiréing via Multi-scale Fusion Networks with Moiré Data Augmentation | [Sensors-2024](https://ieeexplore.ieee.org/abstract/document/10510240) |     |     |     |
